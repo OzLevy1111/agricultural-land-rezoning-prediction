@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- project-specific ---
+# course instructions (not ours to publish)
+Course_Project_2026.pdf
+# duplicate of data/raw/rmi_planning_inventory_2018.xls
+/ch33920180228105858.xls
