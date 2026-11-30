@@ -111,4 +111,4 @@ Requires Python 3.10+. Step 2 needs an internet connection; its outputs are alre
 ## Team
 
 - Oz Levy
-- _(partner – to be added)_
+- Idan Vider
