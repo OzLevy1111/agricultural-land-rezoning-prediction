@@ -92,6 +92,7 @@ pip install -r requirements.txt
 python src/01_load_clean.py            # clean the RMI inventory
 python src/02_download_enrichment.py   # download enrichment data (already in data/raw)
 python src/03_merge.py                 # build data/processed/plans_enriched.csv
+python src/04_eda.py                   # exploratory analysis -> figures/eda/
 ```
 
 Requires Python 3.10+. Step 2 needs an internet connection; its outputs are already committed, so it can be skipped.
@@ -102,7 +103,7 @@ Requires Python 3.10+. Step 2 needs an internet connection; its outputs are alre
 
 - [x] Data loading, cleaning and leakage analysis
 - [x] Enrichment and joins
-- [ ] Exploratory data analysis
+- [x] Exploratory data analysis
 - [ ] Preprocessing (encoding, scaling, class imbalance)
 - [ ] Classification: Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, SVM
 - [ ] Clustering: K-Means, Agglomerative, DBSCAN / GMM
